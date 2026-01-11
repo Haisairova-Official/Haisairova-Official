@@ -11,4 +11,4 @@
 > —— Friedrich Nietzsche,  
 > *Also sprach Zarathustra*
 
-![status](https://img.shields.io/badge/status-active-informational)
+![status](https://img.shields.io/badge/My_Status-Alive(Temporary)-informational)
